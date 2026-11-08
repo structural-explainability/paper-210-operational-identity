@@ -88,8 +88,8 @@ Follow these steps exactly when creating a new release.
 ### Task 1. Update release metadata (manual edits)
 
 1.1. CITATION.cff: update version and date-released
-1.2. CHANGELOG.md: add section, move unreleased entries, update links, update release command.
-     Update the arXiv Comments summary.
+1.2. CHANGELOG.md: add section, move unreleased entries, update links
+1.3 Update the arXiv Comments summary.
 
 ### Task 2. Set up and Validate
 
@@ -145,12 +145,6 @@ After the required GitHub Actions succeed:
 ```shell
 git tag vX.Y.Z -m "X.Y.Z"
 git push origin vX.Y.Z
-```
-
-After it succeeds, for a major revision, create a release:
-
-```shell
-gh release create v0.1.0 --verify-tag --title "v0.1.0" --generate-notes
 ```
 
 ## Only As Needed (delete a tag)
